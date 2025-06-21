@@ -1,0 +1,1 @@
+MoonWolf-Game es un juego básico sobre mascotas, desarrollado en HTML, JavaScript y CSS. El propósito es ofrecer una experiencia interactiva y educativa sobre el cuidado de mascotas.

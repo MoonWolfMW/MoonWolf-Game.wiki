@@ -7,6 +7,8 @@ bash
 git checkout main
 git pull
 git checkout -b hotfix/nombre-del-hotfix
+
+
 2. Realiza los cambios necesarios
 Haz las modificaciones para solucionar el problema, luego realiza uno o más commits:
 https://github.com/MoonWolfMW/MoonWolf-Game/wiki/_new
